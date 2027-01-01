@@ -12,6 +12,19 @@
             3. Add a new <item> block below with the version, signature, and download URL
         -->
         <item>
+            <title>Version 1.7.13</title>
+            <pubDate>Fri, 01 Jan 2027 10:32:52 +0000</pubDate>
+            <sparkle:version>82</sparkle:version>
+            <sparkle:shortVersionString>1.7.13</sparkle:shortVersionString>
+            <description><![CDATA[<p>Fixed a sign-in timeout after signing out. You can now sign back in with Google or GitHub without restarting AppSprint.</p>]]></description>
+            <enclosure
+                url="https://github.com/dev-err418/app-sprint-aso-releases/releases/download/v1.7.13/AppSprintASO.dmg"
+                sparkle:edSignature="eX6VHfDFt4BUPawI+OYpO/mRnx3x4YVEvMcOl9m7Nfvk5xkzozgq9rqV4nLJZspUsiV7NmyPQincuwAo43N4CQ=="
+                length="15196897"
+                type="application/octet-stream"
+            />
+        </item>
+        <item>
             <title>Version 1.7.12</title>
             <pubDate>Sat, 26 Dec 2026 11:47:41 +0000</pubDate>
             <sparkle:version>81</sparkle:version>
